@@ -78,6 +78,21 @@ Model explainability dashboards
 
 Cloud & Colab optimization
 
+📜 License
+
+This repository is intended for educational and research purposes.
+Use responsibly and cite data sources where applicable.
+
+⭐ Support
+
+If you find this repository useful:
+
+⭐ Star the repo
+
+🍴 Fork for experimentation
+
+🧠 Use it in academic or portfolio projects
+
 
 
 
